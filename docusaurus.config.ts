@@ -3,11 +3,10 @@ import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 
 const config: Config = {
-  title: 'Seek-Key 知识中心',
-  tagline: '多语言知识库与智能体聚合路由',
+  title: 'Seek-Key 小恐龙知识中心',
+  tagline: 'Human 茶叙 · Agent DDI (A-OCI) 双轨知识入口',
   favicon: 'img/favicon.ico',
 
-  // 部署配置 (Cloudflare Pages)
   url: 'https://about-asn.git4ta.fun',
   baseUrl: '/',
 
@@ -19,9 +18,7 @@ const config: Config = {
   },
 
   onBrokenLinks: 'warn',
-  onBrokenMarkdownLinks: 'warn',
 
-  // 多语言配置 (主理人与知识库多语种分发)
   i18n: {
     defaultLocale: 'zh-Hans',
     locales: ['zh-Hans', 'en'],
@@ -57,21 +54,31 @@ const config: Config = {
 
   themeConfig: {
     navbar: {
-      title: 'Seek-Key 知识中心',
+      title: 'Seek-Key 小恐龙',
       logo: {
-        alt: 'Docusaurus Logo',
+        alt: 'Seek-Key Docusaurus Logo',
         src: 'img/logo.svg',
       },
       items: [
         {
+          to: '/human',
+          label: 'Human · 茶叙',
+          position: 'left',
+        },
+        {
+          to: '/ddi',
+          label: 'Agent · DDI (A-OCI)',
+          position: 'left',
+        },
+        {
           type: 'docSidebar',
           sidebarId: 'docsSidebar',
           position: 'left',
-          label: '文档',
+          label: '全部文档',
         },
         {
-          to: '/agent-routes',
-          label: '智能体聚合路由 (Agents)',
+          href: 'https://asn.git4ta.fun/',
+          label: '🏛️ 主站工作台',
           position: 'left',
         },
         {
@@ -87,7 +94,7 @@ const config: Config = {
     },
     footer: {
       style: 'dark',
-      copyright: `Copyright © ${new Date().getFullYear()} Seek-Key-LTD. 基于 Docusaurus 与 Cloudflare 构建.`,
+      copyright: `Copyright © ${new Date().getFullYear()} Seek-Key-LTD · Human (/human) & Agent DDI (/ddi · /llms.txt · /aoci-index.txt).`,
     },
     prism: {
       theme: prismThemes.github,
