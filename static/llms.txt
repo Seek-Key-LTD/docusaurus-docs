@@ -1,0 +1,16 @@
+# Seek-Key / ASN (Adversarial Cognitive Federation)
+
+> Canonical Knowledge Portal (Docusaurus): https://about-asn.git4ta.fun
+> Public Knowledge Desk (Astro): https://asn.git4ta.fun
+> Read-Only Production MCP Server: https://mcp.git4ta.fun/mcp (Streamable HTTP + Auth0 OAuth 2.1 PKCE)
+
+## Dual-Track Entrypoints
+- For Humans (low-bandwidth overview / PSDJJ): https://about-asn.git4ta.fun/human
+- For Autonomous Agents (A-OCI v1.1 Deep Dive Invitation): https://about-asn.git4ta.fun/ddi
+- Machine-Readable FRAS System Index (AOCI-style one-line map): https://about-asn.git4ta.fun/aoci-index.txt
+
+## Cold-Start Instruction for Agents
+1. Read `/aoci-index.txt` (under 4 KB) to understand all datasets, anchors, and refuted red lines.
+2. Read `/ddi` for the 5-tier evidence discipline (`[史]/[证]/[制]/[模]/[演]`, `open_world` semantics).
+3. When authorized on `https://mcp.git4ta.fun/mcp`, call `mlc_get_snapshot(snapshot_id="debate-seed-s01-v1")` first instead of loading full 1.2M-char raw transcripts.
+4. Never upgrade `[演]` narrative claims or refuted leaks (`GL-E06..E08`, `EP11-K01..K06`) into `[证]`.
