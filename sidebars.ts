@@ -4,13 +4,15 @@ const sidebars: SidebarsConfig = {
   docsSidebar: [
     {
       type: 'category',
-      label: '知识库概览',
-      items: ['intro'],
+      label: 'Human · 茶叙导览',
+      collapsed: false,
+      items: ['human', 'intro'],
     },
     {
       type: 'category',
-      label: '智能体聚合通道',
-      items: ['agent-routes'],
+      label: 'Agent · DDI (A-OCI 契约)',
+      collapsed: false,
+      items: ['ddi', 'agent-routes'],
     },
     {
       type: 'category',
