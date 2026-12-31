@@ -14,6 +14,10 @@ const config: Config = {
   organizationName: 'Seek-Key-LTD',
   projectName: 'docusaurus-docs',
 
+  markdown: {
+    format: 'detect',
+  },
+
   onBrokenLinks: 'warn',
   onBrokenMarkdownLinks: 'warn',
 
